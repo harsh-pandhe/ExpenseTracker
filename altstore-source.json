@@ -20,7 +20,7 @@
           "date": "2026-12-08",
           "size": 32000000,
           "localizedDescription": "Multi-form-factor layout, App Faces, interactive smart notifications, and Apple Shortcuts URL trigger support.",
-          "downloadURL": "https://github.com/OWNER/potnis-releases/releases/download/v1.5.0/Potnis-iOS-unsigned.ipa"
+          "downloadURL": "https://github.com/harsh-pandhe/ExpenseTracker/releases/download/v1.5.0/Potnis-iOS-unsigned.ipa"
         }
       ],
       "appPermissions": {

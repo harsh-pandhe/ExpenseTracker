@@ -8,7 +8,7 @@ Potnis for iOS is distributed independently as an unsigned `.ipa` (`Potnis-iOS-u
 
 1. Install **SideStore** (no PC needed after setup) or **AltStore** on your iPhone/iPad following [sidestore.io](https://sidestore.io) or [altstore.io](https://altstore.io).
 2. Either:
-   - **Add Source URL (auto-updates):** Open AltStore/SideStore -> **Sources** -> **+** -> paste `https://raw.githubusercontent.com/<OWNER>/<PUBLIC_REPO>/main/altstore-source.json`, then tap **GET** on **Potnis**.
+   - **Add Source URL (auto-updates):** Open AltStore/SideStore -> **Sources** -> **+** -> paste `https://raw.githubusercontent.com/harsh-pandhe/ExpenseTracker/main/altstore-source.json`, then tap **GET** on **Potnis**.
    - **Manual IPA:** Download `Potnis-iOS-unsigned.ipa` from [Releases](../../releases), open in **Files**, and share it to **AltStore / SideStore**.
 
 ## Option 2: Sideloadly (Windows / macOS)
