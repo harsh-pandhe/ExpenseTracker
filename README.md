@@ -16,7 +16,7 @@ Most expense trackers require uploading your SMS inbox or banking history to rem
 
 - **Real-Time Bank & UPI Capture (Android):** Extracts debits, credits, balances, and merchant names directly from local notification alerts in device memory.
 - **Apple Shortcuts Quick Entry (iOS):** Pre-fill expenses via `potnis://quick-add?amount=...&merchant=...&cat=...` URL triggers + CSV/PDF import.
-- **Multi-Form-Factor Adaptive UI:** Native responsive layout across **Phones**, **Tablets**, **Android Desktop** and **Android Desktop** (adaptive `NavigationRail`, Master-Detail Ledger inspector, keyboard shortcuts `Ctrl+1..5` & `Ctrl+N`).
+- **Multi-Form-Factor Adaptive UI:** Native responsive layout across **Phones**, **Tablets** and **Android Desktop** (adaptive `NavigationRail`, Master-Detail Ledger inspector, keyboard shortcuts `Ctrl+1..5` & `Ctrl+N`).
 - **6 Live Home-Screen Widgets:** Safe-to-Spend Gauge, Quick Entry + 4 Category Shortcuts, Monthly Budget Bars, Bills & IOUs Due Soon, Recent Ledger + Review Queue, and Net Worth Snapshot with 1-tap privacy mask.
 - **Interactive Smart Notifications:** Answer right from the shade (`✓ Category`, `Switch category`, `Add quick note`, `Mark Bill Paid ✓`, `Mark IOU Settled ✓`), plus budget milestone & spend-spike alerts.
 - **Duolingo-Style Collectible App Faces:** Switch between **Potnis Classic**, **Winter Mint**, **Diwali Diya**, **Matcha Zen**, **Cyber Pulse**, and **Founder Orbit** to transform your in-app mascot and home-screen icon.
