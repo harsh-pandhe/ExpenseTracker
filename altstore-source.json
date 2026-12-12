@@ -1,0 +1,34 @@
+{
+  "name": "Potnis Releases",
+  "identifier": "app.baaki.potnis.repo",
+  "subtitle": "100% offline Indian rupee expense & net-worth tracker — zero telemetry.",
+  "description": "Direct sideload repository for Potnis on iOS via AltStore and SideStore (no Apple App Store account needed).",
+  "website": "https://harsh-pandhe.github.io/potnis",
+  "tintColor": "#7C3AED",
+  "apps": [
+    {
+      "name": "Potnis",
+      "bundleIdentifier": "app.baaki.potnis",
+      "developerName": "Harsh Pandhe",
+      "subtitle": "Offline privacy-first expense, budget & net-worth ledger",
+      "localizedDescription": "Track your expenses, UPI & card spends, monthly category caps, bills/EMIs, IOUs, and true net worth completely offline on-device.\n\nIncludes Apple Shortcuts quick-entry triggers (potnis://quick-add), Duolingo-style collectible App Faces, and encrypted local backup/restore.",
+      "tintColor": "#7C3AED",
+      "category": "finance",
+      "versions": [
+        {
+          "version": "1.5.0",
+          "date": "2026-12-08",
+          "size": 32000000,
+          "localizedDescription": "Multi-form-factor layout, App Faces, interactive smart notifications, and Apple Shortcuts URL trigger support.",
+          "downloadURL": "https://github.com/OWNER/potnis-releases/releases/download/v1.5.0/Potnis-iOS-unsigned.ipa"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSFaceIDUsageDescription": "Unlock your private offline Potnis ledger with Face ID"
+        }
+      }
+    }
+  ]
+}
