@@ -1,3 +1,7 @@
+<div align="center">
+  <img src="docs/assets/hero_bento.png" alt="Potnis — On-Device Bank & UPI Alert Ledger (Google Play)" width="100%" />
+</div>
+
 # Potnis (`app.baaki`) — Offline-First Personal Finance & Net Worth Tracker
 
 > **100% offline. Zero `INTERNET` permission. Zero cloud telemetry.**  
