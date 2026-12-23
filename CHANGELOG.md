@@ -1,5 +1,15 @@
 # Changelog
 
+## v1.7.0 (Build 17) — in Google Play review
+- **Livelier widgets.** Safe-to-spend shows a glowing progress ring beside the numbers, with a 14-day spending trend on wider sizes; the Month widget adds in/out bars and a trend line.
+- **Notifications you control.** A notification for each new entry (amount, merchant, category) with Undo and Change category buttons, plus a settings page to choose what you get.
+- **One payment, one entry.** A payment reported by several sources (bank SMS, UPI-app alert, Truecaller) is matched by its UPI/bank reference first, then by amount and a time window, and stored once with the best name and category. Incoming payments are no longer read as expenses.
+- **Smarter categories and names.** People you pay stay in Transfers; short keywords match whole words only; "Paid ₹300 to <shop>" alerts get the shop name; real bank messages whose payee contains words like "Limited" or "Recharge" are no longer dropped as ads.
+- **Import bank statements** (CSV or PDF; HDFC, SBI, ICICI, Axis, Kotak) filling in only what capture missed, with the account you pick.
+- **Refunds paired with the original spend**, **credit card billing cycles** with due-date reminders, and **multiple currencies in one total** (foreign accounts count toward net worth at your saved rate).
+- **Capture health** shows what was read and from where, and flags entries that need a check.
+- Status: submitted to Google Play on 24 Dec 2026 and awaiting review; it is not yet available to everyone.
+
 ## v1.6.1 (Build 13)
 - **Payments no longer counted twice.** A payment alerted by both your bank SMS and PhonePe/GPay is stored once, and doubles already in your ledger are merged on first launch, so In/Out totals stop inflating.
 - **Real names, proper capitalisation.** No more "your linked bank account", "Unknown" or raw handles. IRCTC reads "IRCTC"; coffee is Food; people you pay are Transfers; bank fees are "Bank charges".
