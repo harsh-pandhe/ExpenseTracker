@@ -9,7 +9,7 @@
 - [x] Duplicate-proof capture (bank SMS + app alert merged), clean payee names (v1.6.1)
 - [ ] Optional, off-by-default feedback: report a wrong name, rate the app, anonymous counts (privacy-reviewed first)
 - [ ] Encrypted backup to your own Google Drive (end-to-end, we never see it)
-- [x] CSV / PDF / Excel (.xlsx) statement import, with Kotak PDFs (1.7)
+- [x] CSV / PDF / Excel (.xlsx and .xls) statement import, with Kotak PDFs (1.7)
 - [x] Scan for missed alerts, background capture check, paste a bank SMS with preview, learned categories (1.7.3, in testing)
 - [ ] Per-bank statement presets beyond Kotak (HDFC, SBI, ICICI, Axis)
 - [ ] Recurring Transfer & Credit Card Bill Split Templates
