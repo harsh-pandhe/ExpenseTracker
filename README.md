@@ -22,7 +22,7 @@ Most expense trackers require uploading your SMS inbox or banking history to rem
 
 - **One payment, one entry (1.7):** bank SMS, UPI-app alerts and Truecaller notices for the same payment are merged using the UPI/bank reference, so nothing is counted twice.
 - **Per-entry notifications with Undo (1.7):** every new entry can notify you with Undo and Change category buttons.
-- **Statement import (CSV, PDF incl. Kotak, Excel .xlsx), card cycles, multi-currency totals (1.7).**
+- **Statement import (CSV, PDF incl. Kotak, Excel .xlsx and .xls), card cycles, multi-currency totals (1.7).**
 - **Scan for missed alerts, paste a bank SMS, subscriptions view, app lock for widgets (1.7.3, in testing).**
 - **Real-Time Bank & UPI Capture (Android):** Extracts debits, credits, balances, and merchant names directly from local notification alerts in device memory.
 - **Apple Shortcuts Quick Entry (iOS):** Pre-fill expenses via `potnis://quick-add?amount=...&merchant=...&cat=...` URL triggers + CSV/PDF import.

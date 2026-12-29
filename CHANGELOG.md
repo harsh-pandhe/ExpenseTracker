@@ -4,7 +4,7 @@
 - **Scan for missed alerts.** Pull down on Home to pull in any bank alert still in your notification shade; Potnis tells you what it found or why capture is off.
 - **Capture stays healthy.** A background check about every 3 hours reconnects capture if Android dropped it and tells you once if it stops or goes quiet. New "Keep capture running on this phone" help for Xiaomi, Oppo/Realme/OnePlus, Vivo, Samsung and Huawei.
 - **Paste a bank SMS** and see exactly what would be imported before anything saves. **Learned categories**: one correction teaches Potnis other spellings of that merchant.
-- **More statement formats:** Kotak PDFs and Excel (.xlsx) files, with deposit sweeps kept out of spending and full payee names filled in from your alerts.
+- **More statement formats:** Kotak PDFs and Excel (.xlsx and .xls) files, with deposit sweeps kept out of spending and full payee names filled in from your alerts.
 - **Insights:** money sent to people shown apart from shops, and a subscriptions view with next dates, price changes and charges that stopped.
 - **Foreign-currency card alerts** are captured in their own currency. Changing your main currency converts your budget instead of relabelling it; yen and won amounts edit properly.
 - **App lock now covers the home-screen widgets.** Delete an account, export anonymised alert samples, an (i) help button on each main page, and IOU/goal/budget events in Alerts.
