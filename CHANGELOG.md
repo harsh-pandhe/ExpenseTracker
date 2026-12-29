@@ -1,6 +1,28 @@
 # Changelog
 
-## v1.7.0 (Build 17) — in Google Play review
+## v1.7.3 (Build 28) — in testing, not yet released
+- **Scan for missed alerts.** Pull down on Home to pull in any bank alert still in your notification shade; Potnis tells you what it found or why capture is off.
+- **Capture stays healthy.** A background check about every 3 hours reconnects capture if Android dropped it and tells you once if it stops or goes quiet. New "Keep capture running on this phone" help for Xiaomi, Oppo/Realme/OnePlus, Vivo, Samsung and Huawei.
+- **Paste a bank SMS** and see exactly what would be imported before anything saves. **Learned categories**: one correction teaches Potnis other spellings of that merchant.
+- **More statement formats:** Kotak PDFs and Excel (.xlsx and .xls) files, with deposit sweeps kept out of spending and full payee names filled in from your alerts.
+- **Insights:** money sent to people shown apart from shops, and a subscriptions view with next dates, price changes and charges that stopped.
+- **Foreign-currency card alerts** are captured in their own currency. Changing your main currency converts your budget instead of relabelling it; yen and won amounts edit properly.
+- **App lock now covers the home-screen widgets.** Delete an account, export anonymised alert samples, an (i) help button on each main page, and IOU/goal/budget events in Alerts.
+- Fixes: promo and invite offers are no longer captured as income, Undo works with app lock on, merged captures keep both alert texts, Potnis stays locked (with a retry screen) if it cannot read its settings, and Ctrl+1 to 5 / Ctrl+N work right after launch in desktop windows.
+- Still no internet permission and nothing leaves your phone.
+
+## v1.7.2 (Build 27)
+- **Transactions month selector** with Custom range and All time; totals match what is shown.
+- **Unmatched alerts go to your default account** (switch off in Settings).
+- **More banks and apps watched:** IDFC FIRST, IndusInd, AU, Canara, Union, Bandhan, Yes Bank, Jupiter, Navi, Fi, Slice, Kiwi, CheQ, OneCard, super.money, Tata Neu.
+- **Better categories** for Indian restaurants, coffee chains, fuel, cabs, bills, health, shopping and more; refunds are named after the merchant.
+- In-app updates from Google Play, winter snow in December/January, bigger illustrations, fewer crowded screens, and app lock no longer gets stuck if the phone's screen lock is removed.
+
+## v1.7.1
+- **Daily spend limit alert**, **grouped notifications**, and **amounts hidden on the lock screen** by default.
+- Refunds only pair with an expense on the same account.
+
+## v1.7.0 (Build 17)
 - **Livelier widgets.** Safe-to-spend shows a glowing progress ring beside the numbers, with a 14-day spending trend on wider sizes; the Month widget adds in/out bars and a trend line.
 - **Notifications you control.** A notification for each new entry (amount, merchant, category) with Undo and Change category buttons, plus a settings page to choose what you get.
 - **One payment, one entry.** A payment reported by several sources (bank SMS, UPI-app alert, Truecaller) is matched by its UPI/bank reference first, then by amount and a time window, and stored once with the best name and category. Incoming payments are no longer read as expenses.
@@ -8,7 +30,6 @@
 - **Import bank statements** (CSV or PDF; HDFC, SBI, ICICI, Axis, Kotak) filling in only what capture missed, with the account you pick.
 - **Refunds paired with the original spend**, **credit card billing cycles** with due-date reminders, and **multiple currencies in one total** (foreign accounts count toward net worth at your saved rate).
 - **Capture health** shows what was read and from where, and flags entries that need a check.
-- Status: submitted to Google Play on 24 Dec 2026 and awaiting review; it is not yet available to everyone.
 
 ## v1.6.1 (Build 13)
 - **Payments no longer counted twice.** A payment alerted by both your bank SMS and PhonePe/GPay is stored once, and doubles already in your ledger are merged on first launch, so In/Out totals stop inflating.
